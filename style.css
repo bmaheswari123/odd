@@ -1,0 +1,50 @@
+header{
+    background-color:#009270 ;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+ul{
+    display: flex;
+    list-style: none;
+    width:600px;
+    justify-content: space-between;
+}
+li{
+    color: white;
+    cursor: pointer;
+}
+button{
+    height: 30px;
+    width:120px;
+    background-color: white;
+    border:none;
+    border-radius: 15px;
+}
+#container{
+    height: 20px;
+    width:20px;
+    background-color: blue;
+    border: 1px solid red;
+    animation-name: section;
+    animation-delay: 2s;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes section{
+    from{background-color: blue;}
+    to{background-color: rgb(234, 47, 196);}
+}
+.abcd{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#part1, #part2, #part3, #part4, #part5{
+    height:200px;
+    width: 200px;
+    background-color: blueviolet;
+    margin: 10px;
+}
